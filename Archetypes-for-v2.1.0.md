@@ -4,7 +4,7 @@ Available templates:
 
 | ArtifactId | Description |
 | ---------- | ----------- |
-| `demetra-archetype-quickstart` | An archetype to generate an empty skeleton of a JD+ extension |
+| `demetra-archetype-quickstart` | An archetype to generate a core+desktop extension for JD+ |
 
 ## Pre-requisites
 - JDK 1.7 or later
