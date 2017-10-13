@@ -4,8 +4,9 @@ These templates allow developers to create plugins for JD+ in a easy and consist
 
 ## How to use
 
-Specific implementations:
+Specific versions:
 - [Templates for JD+ v2.1.0](Archetypes-for-v2.1.0)
+- [Templates for JD+ v2.2.0](Archetypes-for-v2.2.0)
 
 ## How to build
 
