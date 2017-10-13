@@ -1,10 +1,10 @@
-[Maven templates](https://maven.apache.org/guides/introduction/introduction-to-archetypes.html) for [JDemetra+](https://github.com/jdemetra/jdemetra-app).  
+[Maven templates](https://maven.apache.org/guides/introduction/introduction-to-archetypes.html) for [JDemetra+ v2.1.0](https://github.com/jdemetra/jdemetra-app/releases/tag/v2.1.0).  
 
 Available templates:
 
 | ArtifactId | Description |
 | ---------- | ----------- |
-| `demetra-archetype-quickstart` | An archetype to generate an empty skeleton of a JDemetra+ extension |
+| `demetra-archetype-quickstart` | An archetype to generate an empty skeleton of a JD+ extension |
 
 ## Pre-requisites
 - JDK 1.7 or later
@@ -40,14 +40,4 @@ mvn archetype:generate -DarchetypeRepository=https://oss.jfrog.org/artifactory/o
 Fill in the required properties and proceed.
 
 Then cd into the generated project; you can build it like any other Maven project.
-
-## How to build the archetype
-
-If you have Maven and Git installed, simply issue the following commands in a terminal to clone this GitHub repository and build the archetype with Maven:
-
-```Shell
-git clone git://github.com/nbbrd/jdemetra-archetypes.git
-cd jdemetra-archetypes
-mvn install
-```
 
