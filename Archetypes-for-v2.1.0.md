@@ -1,4 +1,3 @@
-# JDemetra+ archetypes
 [Maven templates](https://maven.apache.org/guides/introduction/introduction-to-archetypes.html) for [JDemetra+](https://github.com/jdemetra/jdemetra-app).  
 
 Available templates:
@@ -23,7 +22,7 @@ Available templates:
 | --- | ----- |
 | Group ID | `be.nbb.demetra` |
 | Artifact ID | `demetra-archetype-quickstart` |
-| Version | `2.1.0-SNAPSHOT` |
+| Version | `2.1.0` |
 | Repository | `https://oss.jfrog.org/artifactory/oss-release-local` |
 
 4. In step 3, fill the required properties.
@@ -35,7 +34,7 @@ Available templates:
 Open a terminal and copy/paste:
 
 ```Shell
-mvn archetype:generate -DarchetypeRepository=https://oss.jfrog.org/artifactory/oss-release-local -DarchetypeGroupId=be.nbb.demetra -DarchetypeArtifactId=demetra-archetype-quickstart -DarchetypeVersion=2.1.0-SNAPSHOT
+mvn archetype:generate -DarchetypeRepository=https://oss.jfrog.org/artifactory/oss-release-local -DarchetypeGroupId=be.nbb.demetra -DarchetypeArtifactId=demetra-archetype-quickstart -DarchetypeVersion=2.1.0
 ```
 
 Fill in the required properties and proceed.
