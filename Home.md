@@ -1,6 +1,6 @@
 This project contains [Maven templates](https://maven.apache.org/guides/introduction/introduction-to-archetypes.html) for [JDemetra+](https://github.com/jdemetra/jdemetra-app/releases).
 
-These templates allow __java developers__ to create plugins for JD+ in a easy and consistent way.
+These templates allow __Java developers__ to create plugins for JD+ in a easy and consistent way.
 
 ## How to use
 
